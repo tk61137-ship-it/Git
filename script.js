@@ -20,7 +20,7 @@ mainNav.querySelectorAll("a").forEach((link) => {
 
 document.querySelectorAll(".add-button").forEach((button) => {
   button.addEventListener("click", () => {
-    toast.textContent = `「${button.dataset.product}」已加入，期待與你分享！`;
+    toast.textContent = `「${button.dataset.product}」已置入茶盤，敬候品茗！`;
     toast.classList.add("is-visible");
     window.clearTimeout(toastTimer);
     toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 2600);
